@@ -12,6 +12,7 @@ Upgrade to **Shader Variant & Build Time Stripper Pro** (full C# source, 4 safe 
 
 > Winter Sale (ends Jan 5, 2027): 40% OFF via code `WINTER40` — links below auto-apply the discount.
 
+- **Shader Variant & Build Time Stripper Pro (`$14` → `$8.40`):** https://mertskz.gumroad.com/l/bnrzpl/WINTER40
 - **All 6 Unity 6 Editor Tools Suite (`$34` → `$20.40`):** https://mertskz.gumroad.com/l/pixbm/WINTER40
 - **Free Browser Draw Call & VRAM Calculators:** https://meruto-labs.github.io/
 
